@@ -19,6 +19,7 @@ describe('common/i18n matchSupportedLanguage', () => {
     expect(matchSupportedLanguage('zh-TW')).toBe('zh-TW')
     expect(matchSupportedLanguage('it')).toBe('it')
     expect(matchSupportedLanguage('pl')).toBe('pl')
+    expect(matchSupportedLanguage('ar')).toBe('ar')
     expect(matchSupportedLanguage('ru')).toBe('ru')
   })
 
@@ -34,6 +35,7 @@ describe('common/i18n matchSupportedLanguage', () => {
     expect(matchSupportedLanguage('it-IT')).toBe('it')
     expect(matchSupportedLanguage('it-CH')).toBe('it')
     expect(matchSupportedLanguage('pl-PL')).toBe('pl')
+    expect(matchSupportedLanguage('ar-EG')).toBe('ar')
     expect(matchSupportedLanguage('ru-RU')).toBe('ru')
   })
 

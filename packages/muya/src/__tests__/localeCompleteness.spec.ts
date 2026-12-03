@@ -6,12 +6,13 @@ import * as locales from '../locales';
 // `name` tag identifying it. Missing keys would surface untranslated strings;
 // extra keys are dead weight. `en` is the source of truth.
 
-const { de, en, es, fr, it: itLocale, ja, ko, nl, pl, pt, ru, tr, zhCN, zhTW } = locales;
+const { ar, de, en, es, fr, it: itLocale, ja, ko, nl, pl, pt, ru, tr, zhCN, zhTW } = locales;
 
 // Spelled out rather than derived from `locales` so the name-tag suite below
 // asserts against an independent expectation instead of the value it checks.
 // `covers every locale the package exports` keeps the two in sync.
 const nonEnLocales: Array<[string, typeof en]> = [
+    ['ar', ar],
     ['de', de],
     ['es', es],
     ['fr', fr],
@@ -53,7 +54,7 @@ const TECHNICAL_TERMS: Record<string, string> = {
 // Locales that keep the English product names as-is. Not a script property —
 // ru is Cyrillic and still spells Front Matter, Mermaid and PlantUML the
 // English way — so membership is per-locale convention, not per-alphabet.
-const TERM_PRESERVING_LOCALES = ['de', 'es', 'fr', 'it', 'nl', 'pl', 'pt', 'ru'];
+const TERM_PRESERVING_LOCALES = ['ar', 'de', 'es', 'fr', 'it', 'nl', 'pl', 'pt', 'ru'];
 
 describe('locale completeness', () => {
     const enKeys = Object.keys(en.resource).sort();
@@ -79,6 +80,7 @@ describe('locale completeness', () => {
 
     describe('locale name tags', () => {
         const expected: Record<string, string> = {
+            'ar': 'ar',
             'de': 'de',
             'es': 'es',
             'fr': 'fr',

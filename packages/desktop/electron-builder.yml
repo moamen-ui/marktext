@@ -49,6 +49,7 @@ electronLanguages: # Keep Chromium/AppKit locales for the UI languages MarkText 
   # the in-built locales are still the source for the app's own UI.
   - en-US
   - en
+  - ar
   - de
   - es
   - fr
